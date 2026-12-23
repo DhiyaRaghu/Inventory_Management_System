@@ -108,3 +108,12 @@ Orders use an enum with the following statuses:
 
 **Dhiya R**\
 B.E. Computer Science and Engineering
+
+
+## Internship
+
+This project was built during the remote [Spring Boot internship](https://www.skill-me-intern.in/internships/java-spring-boot?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
+
+[![SkillMe Spring Boot internship](https://img.shields.io/static/v1?label=SkillMe&message=Spring%20Boot%20internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=2068)
+
+Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id=2068
